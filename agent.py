@@ -3,7 +3,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from datetime import datetime, timezone
 COINS={"bitcoin":"BTC","ethereum":"ETH","solana":"SOL","chainlink":"LINK","uniswap":"UNI"}
 HOLDINGS={"bitcoin":0.05,"ethereum":0.8,"solana":12,"chainlink":40,"uniswap":25}
-GATEWAY="https://api.sprites.dev/v1/gateway/github"
+GATEWAY="http://sprite.internal/v1/gateway/github/FPQ5wr4kTXLechbHTAaT2A"
 def fetch(url):
  req=urllib.request.Request(url,headers={"User-Agent":"satoshi-sprite/1.0","Accept":"application/json"})
  with urllib.request.urlopen(req,timeout=10) as r: return json.loads(r.read().decode())

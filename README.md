@@ -2,7 +2,7 @@
 
 A personal crypto agent that lives on a Fly.io Sprite, built for Hack-mas.
 
-It watches BTC, ETH, SOL, LINK and UNI, values a tracked portfolio, flags 3%+ moves, summarises market mood, and checks your GitHub account through a Sprites connector. The GitHub OAuth token never lives on the Sprite: calls go through https://api.sprites.dev/v1/gateway/github, which injects credentials server-side.
+It watches BTC, ETH, SOL, LINK and UNI, values a tracked portfolio, flags 3%+ moves, summarises market mood, and checks your GitHub account through a Sprites connector. The GitHub OAuth token never lives on the Sprite: calls go through http://sprite.internal/v1/gateway/github/FPQ5wr4kTXLechbHTAaT2A, which injects credentials server-side.
 
 ## Run on a Sprite
 
